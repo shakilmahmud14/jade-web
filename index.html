@@ -1,42 +1,39 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jade website</title>
+    <title>Jade</title>
+
     <style>
-        body {
-            background: #EFCD8D;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-        .container {
+
+        html, body {
             width: 100%;
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100dvh;
+            height: 100%;
+            overflow: hidden;
         }
-        .container a {
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
             display: block;
-            padding: 20px;
-            border: 10px;
-            font-size: 20px;
-            text-transform: uppercase;
-            font-weight: 700;
-            text-decoration: none;
-            background: #103630;
-            color: #fff;
-        }
-        .container a:hover {
-            opacity: 0.9;
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <a href="https://asadkabir.com/jade">See Jade Website</a>
-    </div>
+
+    <iframe
+        src="https://asadkabir.com/jade"
+        allow="autoplay; fullscreen; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
 </body>
 </html>
